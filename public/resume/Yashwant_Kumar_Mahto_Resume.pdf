@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 6 0 R /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1737 >>
+stream
+BT /F2 24 Tf 56 790 Td (Yashwant Kumar Mahto) Tj ET
+BT /F1 12 Tf 56 757 Td (Cloud Computing | DevOps | Networking | Cybersecurity) Tj ET
+BT /F1 11 Tf 56 736 Td (Location: Bhopal, Madhya Pradesh, India) Tj ET
+BT /F1 11 Tf 56 716 Td (GitHub: github.com/Yashwant377) Tj ET
+BT /F2 14 Tf 56 686 Td (Education) Tj ET
+BT /F1 11 Tf 56 663 Td (B.Tech - Computer Science and Engineering \(Cyber Security\)) Tj ET
+BT /F1 11 Tf 56 643 Td (IES College of Technology, Bhopal, Madhya Pradesh) Tj ET
+BT /F2 14 Tf 56 613 Td (Certifications) Tj ET
+BT /F1 11 Tf 56 590 Td (- AWS Certified Cloud Practitioner) Tj ET
+BT /F1 11 Tf 56 570 Td (- Oracle Cloud Infrastructure Foundations Associate) Tj ET
+BT /F1 11 Tf 56 550 Td (- Oracle Cloud Infrastructure Architect Associate) Tj ET
+BT /F1 11 Tf 56 530 Td (- Oracle Cloud Infrastructure Developer Associate) Tj ET
+BT /F1 11 Tf 56 510 Td (- Cisco Networking Academy certifications / course achievements) Tj ET
+BT /F2 14 Tf 56 480 Td (Technical Skills) Tj ET
+BT /F1 11 Tf 56 457 Td (Cloud: AWS, Azure, GCP, OCI) Tj ET
+BT /F1 11 Tf 56 437 Td (DevOps: Docker, Kubernetes, Jenkins, GitHub Actions, Terraform, Ansible, Maven, SonarQube) Tj ET
+BT /F1 11 Tf 56 417 Td (Networking: CCNA concepts, VLAN, Routing & Switching, OSPF, NAT, DHCP, DNS, TCP/IP) Tj ET
+BT /F1 11 Tf 56 397 Td (Systems: Linux, Red Hat, Windows, Kali Linux) Tj ET
+BT /F1 11 Tf 56 377 Td (Programming: Python, C++, JavaScript, Bash, YAML, HTML, CSS) Tj ET
+BT /F1 11 Tf 56 357 Td (Development: React, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, REST APIs) Tj ET
+BT /F1 9 Tf 56 337 Td (Placeholder resume generated from verified portfolio data.) Tj ET
+BT /F1 9 Tf 56 319 Td (Replace it from Admin > Resume Management with your own PDF.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2184
+%%EOF
